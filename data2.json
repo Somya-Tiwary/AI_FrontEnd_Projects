@@ -1,0 +1,28 @@
+{
+  "roles": [
+    {
+      "name": "Frontend Developer",
+      "skills": ["html", "css", "javascript"]
+    },
+    {
+      "name": "Backend Developer",
+      "skills": ["node", "java", "python", "database"]
+    },
+    {
+      "name": "Data Analyst",
+      "skills": ["python", "excel", "sql"]
+    },
+    {
+      "name": "AI Engineer",
+      "skills": ["python", "machine learning", "ai"]
+    }
+  ],
+
+  "suggestions": [
+    "Add more projects to your resume.",
+    "Include internships or real-world experience.",
+    "Highlight achievements with numbers.",
+    "Improve formatting and clarity.",
+    "Add GitHub or portfolio link."
+  ]
+}

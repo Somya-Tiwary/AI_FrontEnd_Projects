@@ -1,0 +1,9 @@
+
+[
+  {"name": "iPhone 14", "category": "phone"},
+  {"name": "Samsung Galaxy S23", "category": "phone"},
+  {"name": "Nike Shoes", "category": "shoes"},
+  {"name": "Adidas Sneakers", "category": "shoes"},
+  {"name": "HP Laptop", "category": "laptop"},
+  {"name": "Dell Laptop", "category": "laptop"}
+]
